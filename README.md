@@ -1,0 +1,4 @@
+# CertiEdge Consultancy
+Static nine-page website. Upload the contents of this directory to the root of a GitHub repository. In Cloudflare Pages select no framework, no build command, and output directory `/`.
+
+The original MP4 and logo were not available in the working session. Place the optimized MP4 at `assets/hero.mp4`; the home page otherwise uses its gradient fallback. The wordmark is text, not the original logo. Replace with the approved original logo before launch. The resources page links to the original blog; migrate articles before switching the domain to avoid losing them. The enquiry form opens WhatsApp or email with prefilled details; it does not send or store submissions on a server. Confirm the published phone number is WhatsApp-enabled before launch. No unverified social profiles are linked. Browser visual QA has not been completed.
